@@ -1,0 +1,156 @@
+@layer overrides;
+@import "tailwindcss" important;
+@import "@mazewordpress/ui/theme.css";
+
+/*
+ * Fitting the shell into wp-admin. Tailwind's utilities are `!important` in a layer, and in the cascade a layered
+ * `!important` beats any unlayered rule; the shell's positioning therefore lives in the `overrides` layer (declared
+ * first, so its `!important` outranks the utilities).
+ */
+@layer overrides {
+  .mazewp-mpf-shell {
+    position: fixed !important;
+    inset-block: var(--maze-admin-bar) 0 !important;
+    inset-inline: var(--maze-wp-menu-width) 0 !important;
+    width: auto !important;
+    z-index: 1 !important;
+    min-height: 0 !important;
+    overflow: hidden !important;
+  }
+
+  .mazewp-mpf-shell [data-slot="sidebar-container"] {
+    top: var(--maze-admin-bar) !important;
+    height: calc(100svh - var(--maze-admin-bar)) !important;
+  }
+
+  .mazewp-mpf-shell .mazewp-mpf-inset {
+    height: calc(100svh - var(--maze-admin-bar)) !important;
+  }
+
+  /* Keep the collapsed inset rail snug around its 32px icon buttons. */
+  @media screen and (min-width: 768px) {
+    .mazewp-mpf-shell [data-slot="sidebar"][data-variant="inset"][data-collapsible="icon"] > [data-slot="sidebar-gap"] {
+      width: calc(var(--sidebar-width-icon) + 0.5rem) !important;
+    }
+
+    .mazewp-mpf-shell [data-slot="sidebar"][data-variant="inset"][data-collapsible="icon"] > [data-slot="sidebar-container"] {
+      width: calc(var(--sidebar-width-icon) + 0.5rem + 2px) !important;
+      padding: 0.25rem !important;
+    }
+  }
+
+  @media screen and (min-width: 768px) {
+    .mazewp-mpf-shell .mazewp-mpf-inset {
+      height: calc(100svh - var(--maze-admin-bar) - 1rem) !important;
+    }
+  }
+
+  /* From WordPress's desktop breakpoint the sidebar sits beside the admin menu (160px, 36px folded), not under it. */
+  @media screen and (min-width: 783px) {
+    .mazewp-mpf-shell [data-slot="sidebar-container"] {
+      inset-inline-start: 160px !important;
+    }
+
+    .folded .mazewp-mpf-shell [data-slot="sidebar-container"] {
+      inset-inline-start: 36px !important;
+    }
+  }
+
+  /* WordPress auto-folds its menu between 783px and 960px. */
+  @media screen and (min-width: 783px) and (max-width: 960px) {
+    .auto-fold .mazewp-mpf-shell [data-slot="sidebar-container"] {
+      inset-inline-start: 36px !important;
+    }
+  }
+}
+
+/* The admin bar's height: 32px, 46px on narrow screens. */
+:root {
+  --maze-admin-bar: 32px;
+  --maze-wp-menu-width: 0px;
+}
+
+@media screen and (min-width: 783px) {
+  :root {
+    --maze-wp-menu-width: 160px;
+  }
+}
+
+body.folded {
+  --maze-wp-menu-width: 36px;
+}
+
+@media screen and (min-width: 783px) and (max-width: 960px) {
+  body.auto-fold:not(.folded) {
+    --maze-wp-menu-width: 36px;
+  }
+}
+
+/* The mobile Sheet sets its own 18rem width; keep it aligned with the compact workspace sidebar. */
+body:has(#mazewp-mpf-app) [data-slot="sidebar"][data-mobile="true"] {
+  --sidebar-width: 11rem !important;
+}
+
+@media screen and (max-width: 782px) {
+  :root {
+    --maze-admin-bar: 46px;
+  }
+}
+
+#wpbody-content > .wrap:has(> #mazewp-mpf-app) {
+  margin: 0;
+}
+
+#wpbody-content > .wrap:has(> #mazewp-mpf-app) {
+  height: calc(100svh - var(--maze-admin-bar));
+  min-height: 0;
+  overflow: hidden;
+}
+
+/*
+ * wp-admin styles bare headings and paragraphs (sizes, margins, colours). Reset them inside the app and its
+ * portalled overlays. Unlayered and ID-scoped, this beats `.wrap h2` while MazeUI's `!important` utilities still win.
+ */
+#mazewp-mpf-app :is(h1, h2, h3, h4, p),
+body > [data-radix-popper-content-wrapper] :is(h1, h2, h3, h4, p),
+body > [role="dialog"] :is(h1, h2, h3, h4, p),
+[data-slot="dialog-content"] :is(h1, h2, h3, h4, p) {
+  margin: 0;
+  padding: 0;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+
+/* Keep the app's confirmation dialogs compact and comfortably wide, including portalled alert dialogs. */
+@layer overrides {
+  body [data-slot="confirm-content"] {
+    width: min(30rem, calc(100vw - 2rem)) !important;
+    max-width: min(30rem, calc(100vw - 2rem)) !important;
+  }
+
+  body [data-slot="confirm-content"] [data-slot="confirm-title"] {
+    font-size: 1rem !important;
+    line-height: 1.5 !important;
+  }
+
+  body [data-slot="confirm-content"] [data-slot="confirm-description"] {
+    font-size: 0.875rem !important;
+    line-height: 1.4 !important;
+  }
+
+  body [data-slot="confirm-content"] [data-slot="confirm-footer"] button {
+    font-size: 0.8125rem !important;
+  }
+}
+
+/* wp-admin draws its own arrow on every select and caps its width at 25rem; MazeUI's select brings its own icon. */
+#mazewp-mpf-app select,
+body [data-slot="sheet-content"] select,
+body [data-slot="dialog-content"] select {
+  max-width: none;
+  min-height: 0;
+  line-height: inherit;
+  background-image: none;
+}

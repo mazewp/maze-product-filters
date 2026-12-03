@@ -1,0 +1,549 @@
+/*
+ * Maze Product Filters: the storefront panel. Inherits the theme's font, colours and radius; every value a theme may
+ * want to change is a --mpf-* custom property. Logical properties keep right-to-left layouts correct.
+ */
+.mpf-panel {
+	--mpf-gap: 0.75rem;
+	--mpf-accent: var(--wp--preset--color--contrast, currentColor);
+	--mpf-muted: color-mix(in srgb, currentColor 60%, transparent);
+	--mpf-line: color-mix(in srgb, currentColor 18%, transparent);
+	--mpf-surface: var(--wp--preset--color--base, Canvas);
+	--mpf-radius: 0.375rem;
+	--mpf-chip-bg: color-mix(in srgb, currentColor 8%, transparent);
+	--mpf-swatch-size: 1.5rem;
+	--mpf-focus: 2px solid var(--mpf-accent);
+	box-sizing: border-box;
+	margin-block-end: 1.5rem;
+	font-size: 0.95em;
+}
+
+.mpf-panel *,
+.mpf-panel *::before,
+.mpf-panel *::after,
+.mpf-drawer * {
+	box-sizing: border-box;
+}
+
+.mpf-sr,
+.mpf-panel .screen-reader-text,
+.mpf-chips .screen-reader-text,
+.mpf-recovery .screen-reader-text {
+	position: absolute !important;
+	inline-size: 1px;
+	block-size: 1px;
+	overflow: hidden;
+	clip: rect(1px, 1px, 1px, 1px);
+	clip-path: inset(50%);
+	white-space: nowrap;
+	border: 0;
+	padding: 0;
+	margin: -1px;
+}
+
+.mpf-form {
+	display: flex;
+	flex-direction: column;
+	gap: var(--mpf-gap);
+	margin: 0;
+}
+
+.mpf-facets {
+	display: flex;
+	flex-direction: column;
+	gap: var(--mpf-gap);
+}
+
+.mpf-panel--horizontal .mpf-facets {
+	flex-direction: row;
+	flex-wrap: wrap;
+	align-items: flex-start;
+}
+
+.mpf-panel--horizontal .mpf-facet {
+	flex: 1 1 12rem;
+	min-inline-size: 10rem;
+}
+
+.mpf-facet {
+	border-block-end: 1px solid var(--mpf-line);
+	padding-block-end: var(--mpf-gap);
+}
+
+.mpf-facet__title {
+	display: block;
+	font-weight: 600;
+	cursor: pointer;
+	padding-block: 0.25rem;
+	list-style: none;
+}
+
+details.mpf-facet > summary.mpf-facet__title::-webkit-details-marker {
+	display: none;
+}
+
+details.mpf-facet > summary.mpf-facet__title::after {
+	content: "";
+	float: inline-end;
+	inline-size: 0.5em;
+	block-size: 0.5em;
+	margin-block-start: 0.45em;
+	border-inline-end: 2px solid currentColor;
+	border-block-end: 2px solid currentColor;
+	transform: rotate(45deg);
+	transition: transform 0.15s ease;
+}
+
+details.mpf-facet[open] > summary.mpf-facet__title::after {
+	transform: rotate(-135deg);
+}
+
+.mpf-facet__body {
+	border: 0;
+	margin: 0;
+	padding: 0.25rem 0 0;
+	min-inline-size: 0;
+}
+
+.mpf-values {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+}
+
+.mpf-value {
+	margin: 0;
+	padding-inline-start: calc(var(--mpf-depth, 0) * 1rem);
+}
+
+.mpf-option {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	min-block-size: 1.75rem;
+	cursor: pointer;
+	line-height: 1.3;
+}
+
+.mpf-option input {
+	margin: 0;
+	accent-color: var(--mpf-accent);
+	inline-size: 1.05rem;
+	block-size: 1.05rem;
+	flex: none;
+}
+
+.mpf-option.is-disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+.mpf-option__count {
+	color: var(--mpf-muted);
+	margin-inline-start: auto;
+	font-size: 0.9em;
+}
+
+.mpf-panel :focus-visible,
+.mpf-drawer :focus-visible {
+	outline: var(--mpf-focus);
+	outline-offset: 2px;
+}
+
+/* Label buttons: the checkbox stays in the accessibility tree; the label looks like a button. */
+.mpf-control--label .mpf-values,
+.mpf-control--swatch .mpf-values {
+	flex-direction: row;
+	flex-wrap: wrap;
+	gap: 0.375rem;
+}
+
+.mpf-control--label .mpf-option {
+	position: relative;
+	border: 1px solid var(--mpf-line);
+	border-radius: var(--mpf-radius);
+	padding: 0.25rem 0.625rem;
+}
+
+.mpf-control--label .mpf-option input,
+.mpf-control--swatch .mpf-option input {
+	position: absolute;
+	opacity: 0;
+	inset: 0;
+	inline-size: 100%;
+	block-size: 100%;
+	cursor: pointer;
+}
+
+.mpf-control--label .mpf-option:has(input:checked) {
+	border-color: var(--mpf-accent);
+	box-shadow: inset 0 0 0 1px var(--mpf-accent);
+	font-weight: 600;
+}
+
+.mpf-control--label .mpf-option:has(input:focus-visible),
+.mpf-control--swatch .mpf-option:has(input:focus-visible) {
+	outline: var(--mpf-focus);
+	outline-offset: 2px;
+}
+
+/* Colour swatches: the colour is never the only cue. The name stays visible; a tick marks the choice. */
+.mpf-control--swatch .mpf-option {
+	position: relative;
+	padding: 0.125rem 0.5rem 0.125rem 0.125rem;
+	border: 1px solid var(--mpf-line);
+	border-radius: 999px;
+}
+
+.mpf-swatch {
+	position: relative;
+	inline-size: var(--mpf-swatch-size);
+	block-size: var(--mpf-swatch-size);
+	border-radius: 50%;
+	background: linear-gradient(135deg, var(--mpf-swatch) 50%, var(--mpf-swatch-2) 50%);
+	box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.2);
+	flex: none;
+}
+
+.mpf-control--swatch .mpf-option:has(input:checked) {
+	border-color: var(--mpf-accent);
+	box-shadow: inset 0 0 0 1px var(--mpf-accent);
+}
+
+.mpf-control--swatch .mpf-option:has(input:checked) .mpf-swatch::after {
+	content: "";
+	position: absolute;
+	inset-inline-start: 34%;
+	inset-block-start: 18%;
+	inline-size: 30%;
+	block-size: 50%;
+	border-inline-end: 2px solid #fff;
+	border-block-end: 2px solid #fff;
+	transform: rotate(45deg);
+	filter: drop-shadow(0 0 1px #000);
+}
+
+/* Rating stars, drawn with a mask so they follow the text colour. */
+.mpf-stars {
+	--mpf-star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z'/%3E%3C/svg%3E");
+	display: inline-block;
+	inline-size: 5.5em;
+	block-size: 1.1em;
+	flex: none;
+	background: linear-gradient(to right, var(--mpf-accent) calc(var(--mpf-stars) * 20%), var(--mpf-line) 0);
+	-webkit-mask: var(--mpf-star) left / 1.1em 1.1em repeat-x;
+	mask: var(--mpf-star) left / 1.1em 1.1em repeat-x;
+}
+
+[dir="rtl"] .mpf-stars {
+	transform: scaleX(-1);
+}
+
+.mpf-control--stars .mpf-option__label {
+	position: absolute;
+	inline-size: 1px;
+	block-size: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+}
+
+/* Show more. */
+.mpf-more > summary {
+	cursor: pointer;
+	margin-block: 0.25rem;
+	text-decoration: underline;
+	text-underline-offset: 2px;
+	list-style: none;
+	font-size: 0.9em;
+}
+
+.mpf-more[open] > summary {
+	display: none;
+}
+
+/* Search, dropdown, price inputs. */
+.mpf-search,
+.mpf-select,
+.mpf-price__inputs input {
+	inline-size: 100%;
+	font: inherit;
+	padding: 0.4rem 0.6rem;
+	border: 1px solid var(--mpf-line);
+	border-radius: var(--mpf-radius);
+	background: var(--mpf-surface);
+	color: inherit;
+}
+
+.mpf-price__inputs {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 0.5rem;
+}
+
+.mpf-price__inputs label {
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+	font-size: 0.9em;
+}
+
+.mpf-price__currency {
+	display: none;
+}
+
+/* The two-handle slider: two range inputs over one track. */
+.mpf-price__ranges {
+	position: relative;
+	block-size: 1.75rem;
+	margin-block: 0.25rem 0.5rem;
+}
+
+.mpf-price__ranges::before {
+	content: "";
+	position: absolute;
+	inset-inline: 0;
+	inset-block-start: 50%;
+	block-size: 4px;
+	border-radius: 2px;
+	transform: translateY(-50%);
+	background: linear-gradient(to right, var(--mpf-line) var(--mpf-from, 0%), var(--mpf-accent) var(--mpf-from, 0%), var(--mpf-accent) var(--mpf-to, 100%), var(--mpf-line) var(--mpf-to, 100%));
+}
+
+[dir="rtl"] .mpf-price__ranges::before {
+	transform: translateY(-50%) scaleX(-1);
+}
+
+.mpf-price__range {
+	position: absolute;
+	inset: 0;
+	inline-size: 100%;
+	margin: 0;
+	background: none;
+	pointer-events: none;
+	-webkit-appearance: none;
+	appearance: none;
+}
+
+.mpf-price__range::-webkit-slider-thumb {
+	pointer-events: auto;
+	-webkit-appearance: none;
+	inline-size: 1.25rem;
+	block-size: 1.25rem;
+	border-radius: 50%;
+	background: var(--mpf-surface);
+	border: 2px solid var(--mpf-accent);
+	cursor: grab;
+}
+
+.mpf-price__range::-moz-range-thumb {
+	pointer-events: auto;
+	inline-size: 1.1rem;
+	block-size: 1.1rem;
+	border-radius: 50%;
+	background: var(--mpf-surface);
+	border: 2px solid var(--mpf-accent);
+	cursor: grab;
+}
+
+.mpf-price__range::-webkit-slider-runnable-track,
+.mpf-price__range::-moz-range-track {
+	background: none;
+}
+
+/* Chips and actions. */
+.mpf-chips {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.375rem;
+}
+
+.mpf-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.375rem;
+	min-block-size: 2rem;
+	padding: 0.25rem 0.75rem;
+	border-radius: 999px;
+	background: var(--mpf-chip-bg);
+	color: inherit;
+	text-decoration: none;
+	font-size: 0.9em;
+}
+
+.mpf-chip:hover .mpf-chip__label {
+	text-decoration: underline;
+}
+
+.mpf-chip--clear {
+	background: none;
+	text-decoration: underline;
+}
+
+.mpf-total {
+	margin: 0;
+	color: var(--mpf-muted);
+}
+
+.mpf-note {
+	margin: 0;
+	font-size: 0.9em;
+}
+
+.mpf-actions {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	flex-wrap: wrap;
+}
+
+.mpf-instant .mpf-apply {
+	display: none;
+}
+
+.mpf-preview-banner {
+	margin: 0 0 0.75rem;
+	padding: 0.5rem 0.75rem;
+	border-inline-start: 4px solid var(--mpf-accent);
+	background: var(--mpf-chip-bg);
+	font-weight: 600;
+}
+
+.mpf-open {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.375rem;
+	font: inherit;
+	padding: 0.5rem 1rem;
+	border: 1px solid var(--mpf-line);
+	border-radius: var(--mpf-radius);
+	background: var(--mpf-surface);
+	color: inherit;
+	cursor: pointer;
+}
+
+.mpf-open[hidden] {
+	display: none;
+}
+
+/* The mobile drawer. */
+.mpf-drawer {
+	position: fixed;
+	inset: 0 auto 0 0;
+	inset-inline-start: 0;
+	margin: 0;
+	inline-size: min(22rem, 92vw);
+	max-inline-size: none;
+	block-size: 100%;
+	max-block-size: none;
+	padding: 0;
+	border: 0;
+	background: var(--wp--preset--color--base, Canvas);
+	color: var(--wp--preset--color--contrast, CanvasText);
+	overflow: auto;
+	font-size: 0.95em;
+}
+
+.mpf-drawer::backdrop {
+	background: rgb(0 0 0 / 0.45);
+}
+
+.mpf-drawer__head {
+	position: sticky;
+	inset-block-start: 0;
+	z-index: 1;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0.75rem 1rem;
+	background: inherit;
+	border-block-end: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+}
+
+.mpf-drawer__title {
+	margin: 0;
+	font-weight: 600;
+}
+
+.mpf-drawer__close {
+	font: inherit;
+	font-size: 1.5rem;
+	line-height: 1;
+	min-inline-size: 2.75rem;
+	min-block-size: 2.75rem;
+	border: 0;
+	background: none;
+	color: inherit;
+	cursor: pointer;
+}
+
+.mpf-drawer .mpf-panel__body {
+	padding: 1rem;
+}
+
+.mpf-drawer .mpf-actions {
+	position: sticky;
+	inset-block-end: 0;
+	padding-block: 0.75rem;
+	background: inherit;
+	border-block-start: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+}
+
+.mpf-drawer .mpf-apply {
+	display: inline-flex;
+}
+
+html.mpf-locked {
+	overflow: hidden;
+}
+
+/* Results being replaced. */
+[data-mpf-region="results"][aria-busy="true"] {
+	opacity: 0.55;
+	transition: opacity 0.15s ease;
+}
+
+.mpf-recovery {
+	margin-block: 1rem;
+}
+
+.mpf-recovery__title {
+	font-weight: 600;
+	margin: 0 0 0.5rem;
+}
+
+.mpf-recovery__actions {
+	margin: 0;
+	padding-inline-start: 1.25rem;
+}
+
+.mpf-editor-notice {
+	padding: 0.75rem;
+	border: 1px dashed currentColor;
+	font-size: 0.9em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.mpf-panel *,
+	.mpf-drawer *,
+	[data-mpf-region="results"][aria-busy="true"] {
+		transition: none !important;
+		animation: none !important;
+	}
+}
+
+@media (forced-colors: active) {
+	.mpf-swatch {
+		forced-color-adjust: none;
+		border: 1px solid CanvasText;
+	}
+
+	.mpf-control--label .mpf-option:has(input:checked),
+	.mpf-control--swatch .mpf-option:has(input:checked) {
+		outline: 2px solid Highlight;
+	}
+}

@@ -1,0 +1,135 @@
+{
+  "_api-jd9Ruo86.js": {
+    "file": "assets/api-jd9Ruo86.js",
+    "name": "api"
+  },
+  "_circle-alert-CTBIM1W6.js": {
+    "file": "assets/circle-alert-CTBIM1W6.js",
+    "name": "circle-alert",
+    "imports": [
+      "_api-jd9Ruo86.js"
+    ]
+  },
+  "_copy-Bp3MJB5y.js": {
+    "file": "assets/copy-Bp3MJB5y.js",
+    "name": "copy",
+    "imports": [
+      "_api-jd9Ruo86.js"
+    ]
+  },
+  "_segmented-control-B5HRJZof.js": {
+    "file": "assets/segmented-control-B5HRJZof.js",
+    "name": "segmented-control",
+    "imports": [
+      "_api-jd9Ruo86.js",
+      "src/main.tsx"
+    ]
+  },
+  "_trash-2-BRzq1Goy.js": {
+    "file": "assets/trash-2-BRzq1Goy.js",
+    "name": "trash-2",
+    "imports": [
+      "_api-jd9Ruo86.js"
+    ]
+  },
+  "src/main.tsx": {
+    "file": "assets/main-CUuxqoIB.js",
+    "name": "main",
+    "src": "src/main.tsx",
+    "isEntry": true,
+    "imports": [
+      "_api-jd9Ruo86.js"
+    ],
+    "dynamicImports": [
+      "src/pages/Presets.tsx",
+      "src/pages/PresetEditor.tsx",
+      "src/pages/Swatches.tsx",
+      "src/pages/Search.tsx",
+      "src/pages/Settings.tsx",
+      "src/pages/Health.tsx",
+      "src/pages/Help.tsx"
+    ],
+    "css": [
+      "assets/main-C1B11fA4.css"
+    ]
+  },
+  "src/pages/Health.tsx": {
+    "file": "assets/Health-DmVqt7Ev.js",
+    "name": "Health",
+    "src": "src/pages/Health.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_api-jd9Ruo86.js",
+      "src/main.tsx",
+      "_circle-alert-CTBIM1W6.js",
+      "_copy-Bp3MJB5y.js"
+    ]
+  },
+  "src/pages/Help.tsx": {
+    "file": "assets/Help-D5zx3bhy.js",
+    "name": "Help",
+    "src": "src/pages/Help.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_api-jd9Ruo86.js",
+      "src/main.tsx"
+    ]
+  },
+  "src/pages/PresetEditor.tsx": {
+    "file": "assets/PresetEditor-ClNw1OPC.js",
+    "name": "PresetEditor",
+    "src": "src/pages/PresetEditor.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_api-jd9Ruo86.js",
+      "_copy-Bp3MJB5y.js",
+      "_trash-2-BRzq1Goy.js",
+      "src/main.tsx",
+      "_circle-alert-CTBIM1W6.js"
+    ]
+  },
+  "src/pages/Presets.tsx": {
+    "file": "assets/Presets-BM26ipjO.js",
+    "name": "Presets",
+    "src": "src/pages/Presets.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_api-jd9Ruo86.js",
+      "_copy-Bp3MJB5y.js",
+      "src/main.tsx",
+      "_trash-2-BRzq1Goy.js",
+      "_segmented-control-B5HRJZof.js"
+    ]
+  },
+  "src/pages/Search.tsx": {
+    "file": "assets/Search-D3ZeE8de.js",
+    "name": "Search",
+    "src": "src/pages/Search.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_api-jd9Ruo86.js",
+      "src/main.tsx"
+    ]
+  },
+  "src/pages/Settings.tsx": {
+    "file": "assets/Settings-bNJ0LaK4.js",
+    "name": "Settings",
+    "src": "src/pages/Settings.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_api-jd9Ruo86.js",
+      "src/main.tsx",
+      "_segmented-control-B5HRJZof.js"
+    ]
+  },
+  "src/pages/Swatches.tsx": {
+    "file": "assets/Swatches-Cg1uXWdz.js",
+    "name": "Swatches",
+    "src": "src/pages/Swatches.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_api-jd9Ruo86.js",
+      "src/main.tsx"
+    ]
+  }
+}

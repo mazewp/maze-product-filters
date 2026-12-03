@@ -1,0 +1,45 @@
+{
+    "compilerOptions": {
+        "target": "ES2022",
+        "lib": [
+            "ES2022",
+            "DOM",
+            "DOM.Iterable"
+        ],
+        "module": "ESNext",
+        "moduleResolution": "Bundler",
+        "resolveJsonModule": true,
+        "jsx": "react-jsx",
+        "strict": true,
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "skipLibCheck": true,
+        "isolatedModules": true,
+        "noEmit": true,
+        "types": [
+            "vite/client",
+            "vitest/globals"
+        ],
+        "paths": {
+            "@mazewordpress/ui/provider": [
+                "./resources/dev_frontend/mazeui/src/provider.tsx"
+            ],
+            "@mazewordpress/ui/utils": [
+                "./resources/dev_frontend/mazeui/src/lib/utils.ts"
+            ],
+            "@mazewordpress/ui/*": [
+                "./resources/dev_frontend/mazeui/src/components/*"
+            ],
+            "@/*": [
+                "./resources/dev_frontend/mazeui/src/*"
+            ]
+        }
+    },
+    "include": [
+        "resources/src",
+        "resources/storefront"
+    ],
+    "exclude": [
+        "resources/**/__tests__"
+    ]
+}

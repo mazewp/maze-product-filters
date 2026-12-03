@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "maze-product-filters/filters",
+	"version": "1.0.0",
+	"title": "Product Filters (Maze)",
+	"category": "woocommerce",
+	"icon": "filter",
+	"description": "Filters and search for the products on this shop, category or search page. Shows the preset placed here, or the one you choose.",
+	"keywords": [ "filter", "facet", "search", "woocommerce" ],
+	"textdomain": "maze-product-filters",
+	"attributes": {
+		"preset": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true, "padding": true },
+		"typography": { "fontSize": true }
+	},
+	"editorScript": "mazewp-mpf-block-editor",
+	"style": "mazewp-mpf-storefront"
+}

@@ -1,0 +1,2943 @@
+# Copyright (C) 2026 MazeWP
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Maze Product Filters for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/maze-product-filters\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-27T09:52:45+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: maze-product-filters\n"
+
+#. Plugin Name of the plugin
+#: maze-product-filters.php
+msgid "Maze Product Filters for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: maze-product-filters.php
+msgid "https://github.com/mazewordpress/maze-product-filters"
+msgstr ""
+
+#. Description of the plugin
+#: maze-product-filters.php
+msgid "Product filters and search for WooCommerce shops: categories, attributes with colour swatches, price slider, stock, rating, on sale and SKU search, on WooCommerce's own product query. Fast, accessible, and safe for search engines."
+msgstr ""
+
+#. Author of the plugin
+#: maze-product-filters.php
+msgid "MazeWP"
+msgstr ""
+
+#: app/Application/Messages.php:27
+msgid "Some settings need attention before this can be saved."
+msgstr ""
+
+#: app/Application/Messages.php:28
+#: app/Http/Controllers/PresetController.php:61
+#: app/Http/Controllers/PresetController.php:135
+msgid "This filter preset no longer exists."
+msgstr ""
+
+#: app/Application/Messages.php:29
+msgid "Someone else saved this preset since you opened it. Reload to see their changes."
+msgstr ""
+
+#: app/Application/Messages.php:30
+msgid "This preset is being saved by another request. Try again in a moment."
+msgstr ""
+
+#: app/Application/Messages.php:31
+msgid "Turn this preset off before deleting it."
+msgstr ""
+
+#: app/Application/Messages.php:32
+msgid "Give the preset a name."
+msgstr ""
+
+#: app/Application/Messages.php:33
+msgid "Add at least one filter before publishing."
+msgstr ""
+
+#. translators: %s: a setting name.
+#: app/Application/Messages.php:34
+#, php-format
+msgid "“%s” is not a setting this version knows."
+msgstr ""
+
+#. translators: %s: a setting name.
+#: app/Application/Messages.php:35
+msgid "The filter list is not valid."
+msgstr ""
+
+#. translators: %d: the maximum number of filters.
+#: app/Application/Messages.php:36
+#, php-format
+msgid "A preset can hold up to %d filters."
+msgstr ""
+
+#. translators: %d: the maximum number of filters.
+#: app/Application/Messages.php:37
+msgid "This kind of filter is not available on this site."
+msgstr ""
+
+#: app/Application/Messages.php:38
+msgid "Two filters share the same identifier. Remove one and add it again."
+msgstr ""
+
+#: app/Application/Messages.php:39
+msgid "A preset can hold this kind of filter only once."
+msgstr ""
+
+#: app/Application/Messages.php:40
+msgid "Choose what this filter uses."
+msgstr ""
+
+#: app/Application/Messages.php:41
+msgid "This attribute or taxonomy no longer exists."
+msgstr ""
+
+#: app/Application/Messages.php:42
+msgid "This attribute or taxonomy is already a filter in this preset."
+msgstr ""
+
+#: app/Application/Messages.php:43
+msgid "Give the filter a label shoppers will see."
+msgstr ""
+
+#: app/Application/Messages.php:44
+msgid "This display is not available for this kind of filter."
+msgstr ""
+
+#: app/Application/Messages.php:45
+msgid "The display settings are not valid."
+msgstr ""
+
+#: app/Application/Messages.php:46
+msgid "Choose how counts are shown."
+msgstr ""
+
+#: app/Application/Messages.php:47
+msgid "A placement rule is not valid."
+msgstr ""
+
+#. translators: %d: the maximum number of rules.
+#: app/Application/Messages.php:48
+#, php-format
+msgid "A preset can have up to %d placement rules."
+msgstr ""
+
+#. translators: %d: the maximum number of terms.
+#: app/Application/Messages.php:49
+#, php-format
+msgid "A rule can name up to %d terms."
+msgstr ""
+
+#. translators: %d: the maximum number of terms.
+#: app/Application/Messages.php:50
+msgid "Choose where the filters appear automatically."
+msgstr ""
+
+#: app/Application/Messages.php:51
+msgid "Enter a colour as a hex code, such as #c00 or #cc0000."
+msgstr ""
+
+#: app/Application/Messages.php:52
+msgid "This attribute no longer exists."
+msgstr ""
+
+#: app/Application/Messages.php:53
+msgid "The request could not be completed."
+msgstr ""
+
+#. translators: %s: the name of the preset that was copied.
+#: app/Application/Presets.php:218
+#, php-format
+msgid "%s (copy)"
+msgstr ""
+
+#: app/Application/Presets.php:246
+#: app/Application/SuggestFacets.php:35
+#: app/I18n/JsStringCatalog.php:516
+msgid "Search"
+msgstr ""
+
+#: app/Application/Presets.php:246
+#: app/Application/SuggestFacets.php:35
+#: app/I18n/JsStringCatalog.php:371
+msgid "Name or SKU"
+msgstr ""
+
+#: app/Application/Presets.php:247
+msgid "Category"
+msgstr ""
+
+#: app/Application/Presets.php:248
+#: app/Application/SuggestFacets.php:62
+#: app/I18n/JsStringCatalog.php:464
+msgid "Price"
+msgstr ""
+
+#: app/Application/Presets.php:249
+#: app/Application/SuggestFacets.php:63
+#: app/I18n/JsStringCatalog.php:138
+msgid "Availability"
+msgstr ""
+
+#: app/Application/Presets.php:250
+#: app/Application/SuggestFacets.php:64
+#: app/I18n/JsStringCatalog.php:414
+msgid "On sale"
+msgstr ""
+
+#: app/Application/Presets.php:254
+#: app/I18n/JsStringCatalog.php:548
+msgid "Shop filters"
+msgstr ""
+
+#: app/Application/SuggestFacets.php:36
+msgid "Shoppers can find a product by name, SKU or barcode."
+msgstr ""
+
+#. translators: %d: number of categories.
+#: app/Application/SuggestFacets.php:45
+#, php-format
+msgid "%d category."
+msgid_plural "%d categories."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of brands.
+#: app/Application/SuggestFacets.php:49
+#, php-format
+msgid "%d brand."
+msgid_plural "%d brands."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of values.
+#: app/Application/SuggestFacets.php:60
+#, php-format
+msgid "An attribute with %d value."
+msgid_plural "An attribute with %d values."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of values.
+#: app/Application/SuggestFacets.php:60
+msgid "Shown as colour swatches."
+msgstr ""
+
+#: app/Http/Controllers/PresetController.php:160
+#: app/Http/Controllers/PresetController.php:175
+#: app/I18n/JsStringCatalog.php:547
+msgid "Shop"
+msgstr ""
+
+#: app/Http/Controllers/PresetController.php:162
+msgid "Product search"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:32
+msgid "“Any” shows products with at least one of the picks; “All” only those with every pick."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:33
+msgid "“Show more” after"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:34
+msgid "(done)"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:35
+msgid "(no label)"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:36
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:37
+msgid "(to do)"
+msgstr ""
+
+#. translators: {column} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:39
+msgid "{column} options"
+msgstr ""
+
+#. translators: {count} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:41
+msgid "{count} characters"
+msgstr ""
+
+#. translators: {count} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:43
+msgid "{count} files added"
+msgstr ""
+
+#. translators: {count}, {position}, {total} are placeholders filled in by the interface. Keep them unchanged.
+#: app/I18n/JsStringCatalog.php:45
+msgid "{count} items moved; the first is now at position {position} of {total}"
+msgstr ""
+
+#. translators: {count}, {max} are placeholders filled in by the interface. Keep them unchanged.
+#: app/I18n/JsStringCatalog.php:47
+msgid "{count} of {max} characters"
+msgstr ""
+
+#. translators: {count} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:49
+msgid "{count} results"
+msgstr ""
+
+#. translators: {count} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:51
+msgid "{count} selected"
+msgstr ""
+
+#. translators: {current}, {total} are placeholders filled in by the interface. Keep them unchanged.
+#: app/I18n/JsStringCatalog.php:53
+msgid "{current} of {total}"
+msgstr ""
+
+#. translators: {date} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:55
+msgid "{date}, selected"
+msgstr ""
+
+#. translators: {item}, {position}, {total} are placeholders filled in by the interface. Keep them unchanged.
+#: app/I18n/JsStringCatalog.php:57
+msgid "{item} moved to position {position} of {total}"
+msgstr ""
+
+#. translators: {label} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:59
+msgid "{label}: met"
+msgstr ""
+
+#. translators: {label} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:61
+msgid "{label}: not met"
+msgstr ""
+
+#. translators: {max} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:63
+msgid "{max}+"
+msgstr ""
+
+#. translators: {name} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:65
+msgid "{name} added"
+msgstr ""
+
+#. translators: {name} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:67
+msgid "{name} is a folder: add the files inside it"
+msgstr ""
+
+#. translators: {name}, {size} are placeholders filled in by the interface. Keep them unchanged.
+#: app/I18n/JsStringCatalog.php:69
+msgid "{name} is larger than {size}"
+msgstr ""
+
+#. translators: {name} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:71
+msgid "{name} is not an allowed file type"
+msgstr ""
+
+#. translators: {name} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:73
+msgid "{name} is typing"
+msgstr ""
+
+#. translators: {start}, {end}, {total} are placeholders filled in by the interface. Keep them unchanged.
+#: app/I18n/JsStringCatalog.php:75
+msgid "{start}–{end} of {total}"
+msgstr ""
+
+#. translators: {title} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:77
+msgid "{title} code"
+msgstr ""
+
+#. translators: {value}, {max} are placeholders filled in by the interface. Keep them unchanged.
+#: app/I18n/JsStringCatalog.php:79
+msgid "{value} of {max}"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:81
+#, php-format
+msgid "%1$d of %2$d done"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:83
+#, php-format
+msgid "%1$s moved to position %2$d of %3$d"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:85
+#, php-format
+msgid "%1$s: %2$s shows (lowest priority number wins)."
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:87
+#, php-format
+msgid "%d filter"
+msgid_plural "%d filters"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:89
+#, php-format
+msgid "%d Health check needs attention"
+msgid_plural "%d Health checks need attention"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:91
+#, php-format
+msgid "%d preset on"
+msgid_plural "%d presets on"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:93
+#, php-format
+msgid "%d values"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:95
+#, php-format
+msgid "%s published product"
+msgid_plural "%s published products"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: {count} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:97
+msgid "+{count} more"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:98
+msgid "0 shows every value."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:99
+msgid "1 for products on sale"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:100
+msgid "A new version of the plugin is available"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:101
+msgid "A preset is a set of filters and the pages it shows on. When several presets match a page, the lowest priority number wins."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:102
+msgid "A variation’s SKU finds its product. Hidden products and products hidden from search are never shown. Up to 100 characters and 10 words."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:103
+msgid "Actions"
+msgstr ""
+
+#. translators: {name} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:105
+msgid "Actions for {name}"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:107
+#, php-format
+msgid "Actions for %s"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:108
+msgid "Add a filter, then choose it to change its settings."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:109
+msgid "Add a place"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:110
+msgid "Add categories, attributes, price, availability, rating, sale or search."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:111
+msgid "Add filter"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:112
+msgid "Add it to your theme"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:113
+msgid "Add terms in WooCommerce"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:114
+msgid "Add the “Product Filters (Maze)” block to the shop sidebar in Appearance › Widgets, or paste the shortcode."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:115
+msgid "Added"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:117
+#, php-format
+msgid "All (%d)"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:118
+msgid "All of them"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:119
+msgid "Alpha"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:120
+msgid "Also inside these categories"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:121
+msgid "Always"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:122
+msgid "AM/PM"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:123
+msgid "Any of them"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:124
+msgid "Applies to searches for products (the shop search form). Other site searches are not changed."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:125
+msgid "Apply"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:126
+msgid "Are you sure?"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:127
+msgid "As in Settings"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:128
+msgid "As sorted in WooCommerce"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:129
+msgid "ascending"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:130
+msgid "Attach file"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:131
+msgid "Attention"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:132
+msgid "Attribute"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:133
+msgid "Attribute archives"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:134
+msgid "Attribute pages"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:135
+msgid "Attribute values, such as filter_color=red,blue"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:136
+msgid "Attributes"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:137
+msgid "Automatic"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:139
+msgid "Back"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:140
+msgid "Back to presets"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:141
+msgid "Below this width, a “Filters” button opens the panel in a drawer. 0 turns the drawer off."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:142
+msgid "Block themes: add the block to the Product Catalog and category templates. The Product Collection block must use the page’s own products (“Sync with current query”)."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:143
+msgid "Block:"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:144
+msgid "Blue"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:145
+msgid "Bold"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:146
+msgid "Brands"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:147
+msgid "Breadcrumb"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:148
+msgid "Brightness"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:149
+msgid "Bulleted list"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:150
+msgid "Buttons"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:151
+msgid "By name"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:152
+msgid "Cancel"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:153
+msgid "carousel"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:154
+msgid "Categories"
+msgstr ""
+
+#. translators: {index}, {count} are placeholders filled in by the interface. Keep them unchanged.
+#: app/I18n/JsStringCatalog.php:156
+msgid "Character {index} of {count}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:157
+msgid "Check again"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:158
+msgid "Check Health"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:159
+msgid "Check the filters and where they show, then publish."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:160
+msgid "Checkboxes"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:161
+msgid "Checkboxes, nested"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:162
+msgid "Choices"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:163
+msgid "Choose"
+msgstr ""
+
+#. translators: {min}, {max} are placeholders filled in by the interface. Keep them unchanged.
+#: app/I18n/JsStringCatalog.php:165
+msgid "Choose {min} to {max} days"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:166
+msgid "Choose a name for this preset."
+msgstr ""
+
+#. translators: {count} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:168
+msgid "Choose at least {count} days"
+msgstr ""
+
+#. translators: {count} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:170
+msgid "Choose at most {count} days"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:171
+msgid "Choose date"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:172
+msgid "Choose dates"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:173
+msgid "Choose terms"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:174
+msgid "Choose the filters shoppers use: categories, attributes, price, stock, rating, sale and search."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:175
+msgid "Choose where it shows in Placement so shoppers see it."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:176
+msgid "Choose year"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:177
+msgid "Chroma"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:178
+msgid "Classic themes: add the block or shortcode to the shop sidebar, or turn on “Show automatically”."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:179
+msgid "Clear"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:180
+msgid "Clear selection"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:181
+msgid "Close"
+msgstr ""
+
+#. translators: {label} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:183
+msgid "Close {label}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:184
+msgid "Close notification"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:185
+msgid "Code"
+msgstr ""
+
+#. translators: {label} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:187
+msgid "Collapse {label}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:188
+msgid "Collapse all"
+msgstr ""
+
+#. translators: {name} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:190
+msgid "Collapse row {name}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:191
+msgid "Colour"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:193
+#, php-format
+msgid "Colour code for %s"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:194
+msgid "Colour format"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:195
+msgid "Colour picker"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:196
+msgid "Colour swatches"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:197
+msgid "Columns"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:198
+msgid "Command Palette"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:199
+msgid "Completed"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:200
+msgid "Confirm"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:201
+msgid "Conversation"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:202
+msgid "Copied"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:203
+msgid "Copy"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:204
+msgid "Copy failed"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:205
+msgid "Copy versions"
+msgstr ""
+
+#. translators: {label} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:207
+msgid "Could not load {label}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:208
+msgid "Could not load the options"
+msgstr ""
+
+#. translators: 1: number of products, 2: the limit.
+#: app/I18n/JsStringCatalog.php:209
+#: app/Platforms/WooCommerce/Health.php:86
+#: app/Platforms/WooCommerce/Health.php:87
+#: app/Platforms/WooCommerce/Health.php:88
+#: app/Platforms/WooCommerce/Health.php:89
+msgid "Counts"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:210
+msgid "Counts beside values"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:211
+msgid "Counts come from WooCommerce’s own engine and are exact. For a filter where any value may match, each count says how many products you get by adding that value."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:212
+msgid "Counts, search engines, and what happens when the plugin is deleted."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:213
+msgid "Create a filter preset"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:214
+msgid "Create attributes such as Colour in WooCommerce"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:215
+msgid "Create your first filter preset"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:216
+msgid "Create your first filter preset. The assistant suggests filters from your categories and attributes."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:217
+msgid "CSS colour"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:218
+msgid "Day"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:219
+msgid "Decrease"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:220
+msgid "Delete"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:222
+#, php-format
+msgid "Delete “%s”?"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:223
+msgid "Delete (turn it off first)"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:224
+msgid "descending"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:225
+msgid "Description"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:226
+msgid "Details"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:227
+msgid "Discard"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:228
+msgid "Discard draft"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:229
+msgid "Discard the draft?"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:230
+msgid "Dismiss"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:231
+msgid "Display"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:232
+msgid "Displays the mobile sidebar."
+msgstr ""
+
+#. translators: {value} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:234
+msgid "Down {value}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:235
+msgid "Draft"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:236
+msgid "Draft preset created"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:237
+msgid "Draft saved"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:239
+#, php-format
+msgid "Drafts (%d)"
+msgstr ""
+
+#. translators: {item} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:241
+msgid "Drag {item}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:242
+msgid "Drop files here"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:243
+msgid "Dropdown (one choice)"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:244
+msgid "Duplicate"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:245
+msgid "Each filtered page has its own address, so shoppers can share it, bookmark it and use Back. These are WooCommerce’s own parameters, so WooCommerce’s filter blocks read the same address."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:246
+msgid "Edit"
+msgstr ""
+
+#. translators: {column} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:248
+msgid "Edit {column}"
+msgstr ""
+
+#. translators: {label} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:250
+msgid "Edit {label}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:251
+msgid "Edit preset name"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:252
+msgid "Empty"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:253
+msgid "Enter a full address, such as https://example.com"
+msgstr ""
+
+#. translators: {label} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:255
+msgid "Expand {label}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:256
+msgid "Expand all"
+msgstr ""
+
+#. translators: {name} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:258
+msgid "Expand row {name}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:259
+msgid "Expand sidebar"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:260
+msgid "Export CSV"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:261
+msgid "Fair"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:262
+msgid "Filter"
+msgstr ""
+
+#. translators: {column} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:264
+msgid "Filter {column}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:265
+msgid "Filter addresses"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:266
+msgid "Filter by status"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:267
+msgid "Filter options"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:268
+msgid "Filter panel found"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:269
+msgid "Filtered pages ask search engines not to index them and point to the unfiltered page, so thousands of combinations do not compete with your real pages. Recommended."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:270
+#: templates/maze-product-filters/panel.php:26
+msgid "Filters"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:272
+#, php-format
+msgid "Filters (%d)"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:273
+msgid "Filters and search for your shop and category pages, on WooCommerce’s own product query."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:274
+msgid "Filters in panel order"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:275
+msgid "Filters open in a drawer with an Apply button"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:276
+msgid "Filters show and results can update in place."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:277
+msgid "Filters show only where the page lists products from WooCommerce: in a block theme, the Product Collection block must use the page’s own products."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:278
+msgid "Find a page or a preset, or start a new preset."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:279
+msgid "Finish"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:280
+msgid "Formatting"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:281
+msgid "Get preview links"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:282
+msgid "Give attribute values a colour and a short label. Filters shown as colour swatches use them; the name always stays visible."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:283
+msgid "Give colour attributes a real colour so shoppers can pick by sight."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:284
+msgid "Go to"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:285
+msgid "Go to first page"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:286
+msgid "Go to last page"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:287
+msgid "Go to next page"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:288
+msgid "Go to page"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:289
+msgid "Go to previous page"
+msgstr ""
+
+#. translators: {index} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:291
+msgid "Go to slide {index}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:292
+msgid "Green"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:293
+msgid "Grid"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:294
+msgid "GTIN, UPC, EAN or ISBN"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:295
+msgid "Has errors"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:296
+msgid "Has problems"
+msgstr ""
+
+#. translators: {level} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:298
+msgid "Heading {level}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:299
+msgid "Health"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:300
+msgid "Health could not load"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:301
+msgid "Health: nothing needs attention."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:302
+msgid "Help"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:303
+msgid "Hex colour"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:304
+msgid "Hide column"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:305
+msgid "Hide them"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:306
+msgid "Horizontal, above the products"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:307
+msgid "Hour"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:308
+msgid "How the filters work and where to place them."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:309
+msgid "How the panel sits on the page and when results update."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:310
+msgid "Hue"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:311
+msgid "If sold-out sizes still match, turn on the attributes lookup table (see Health)."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:312
+#: app/Platforms/WooCommerce/Storefront/PanelBuilder.php:407
+msgid "In stock"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:313
+msgid "In the Site Editor, open the Product Catalog template and add the “Product Filters (Maze)” block beside the products."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:314
+msgid "Increase"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:315
+msgid "Info"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:316
+msgid "instock, onbackorder, outofstock"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:317
+msgid "Italic"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:318
+msgid "Keep filtered pages out of search engines"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:319
+msgid "Label shoppers see"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:320
+msgid "Last 30 days"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:321
+msgid "Last 7 days"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:322
+msgid "Last edited"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:323
+msgid "Last month"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:324
+msgid "Layout"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:325
+msgid "Leave"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:326
+msgid "Leave without saving?"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:327
+msgid "Lightness"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:328
+msgid "Link"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:329
+msgid "Link address"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:330
+msgid "List"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:332
+#, php-format
+msgid "Live · saved %s"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:333
+msgid "Live · the draft differs"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:334
+msgid "Loading"
+msgstr ""
+
+#. translators: {label} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:336
+msgid "Loading {label}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:337
+msgid "Loading more…"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:338
+msgid "Loading results…"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:339
+msgid "Make the search box in your header find SKUs and barcodes too, with the same results as the panel."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:340
+msgid "Maximize"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:341
+msgid "Maximum"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:342
+msgid "Medium"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:343
+msgid "Message"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:344
+msgid "Minimum"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:345
+msgid "Minute"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:347
+#, php-format
+msgid "Missing term #%d"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:348
+msgid "Month"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:349
+msgid "Month navigation"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:350
+msgid "More"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:351
+msgid "More actions"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:352
+msgid "More pages"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:353
+msgid "Most products first"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:355
+#, php-format
+msgid "Move %s down"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:357
+#, php-format
+msgid "Move %s up"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:358
+msgid "Move all to source"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:359
+msgid "Move all to target"
+msgstr ""
+
+#. translators: {item}, {position}, {total} are placeholders filled in by the interface. Keep them unchanged.
+#: app/I18n/JsStringCatalog.php:361
+msgid "Move cancelled. {item} is back at position {position} of {total}."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:362
+msgid "Move down"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:363
+msgid "Move left"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:364
+msgid "Move right"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:365
+msgid "Move to bottom"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:366
+msgid "Move to source"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:367
+msgid "Move to target"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:368
+msgid "Move to top"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:369
+msgid "Move up"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:370
+msgid "Name"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:372
+msgid "Navigate"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:373
+msgid "Never"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:374
+msgid "New messages"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:375
+msgid "New preset"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:376
+msgid "Next"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:377
+msgid "Next month"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:378
+msgid "Next slide"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:379
+msgid "Next year"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:380
+msgid "Next years"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:381
+msgid "No filter panel: place a preset on the shop, then add the block, shortcode or automatic placement."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:382
+msgid "No filters yet"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:383
+msgid "No global attributes yet"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:384
+msgid "No items"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:385
+msgid "No presets match"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:386
+msgid "No presets yet"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:387
+msgid "No preview"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:388
+msgid "No results"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:389
+msgid "No rows"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:390
+msgid "No: I place the block or shortcode"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:391
+msgid "Not deleted"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:392
+msgid "Not placed"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:393
+msgid "Not placed yet: shoppers do not see this preset. Add the shop, categories or search results."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:394
+msgid "Not published"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:395
+msgid "Not published yet"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:396
+msgid "Not saved"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:397
+msgid "Not sent"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:398
+msgid "Not sorted"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:399
+msgid "Nothing found."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:400
+msgid "Nothing matches."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:401
+msgid "Notifications"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:402
+msgid "Number field"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:403
+msgid "Numbered list"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:404
+msgid "Off"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:406
+#, php-format
+msgid "Off (%d)"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:407
+msgid "OK"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:408
+msgid "On"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:410
+#, php-format
+msgid "On (%d)"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:411
+#: app/Platforms/WooCommerce/Storefront/PanelBuilder.php:407
+msgid "On backorder"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:412
+msgid "On larger screens"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:413
+msgid "On phones"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:415
+msgid "On the shop page, product category, tag, brand and attribute pages, and product search results."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:416
+msgid "Open Health"
+msgstr ""
+
+#. translators: %d: number of presets.
+#: app/I18n/JsStringCatalog.php:417
+#: app/Platforms/WooCommerce/Health.php:82
+msgid "Open presets"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:418
+msgid "Open swatches"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:419
+msgid "Opens your shop page as a visitor and checks that the results and a filter panel are found."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:420
+msgid "optional"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:421
+msgid "or / and between an attribute’s values"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:422
+msgid "or click to browse"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:423
+msgid "Order and position"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:424
+msgid "Order of values"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:425
+msgid "Other presets match some of the same pages"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:426
+msgid "Out of stock (only when the shop shows them)"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:427
+msgid "Overview"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:428
+msgid "Page content"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:429
+msgid "Pages"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:430
+msgid "Pagination"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:431
+msgid "Paragraph"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:432
+msgid "Password strength"
+msgstr ""
+
+#. translators: {level} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:434
+msgid "Password strength: {level}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:435
+msgid "Phone layout below (pixels)"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:437
+#, php-format
+msgid "Pick a colour for %s"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:438
+msgid "Pick a colour from the screen"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:439
+msgid "Pick the pages it shows on, then publish. Add the block or shortcode where you want it, or let it show above the products."
+msgstr ""
+
+#. translators: {item}, {position}, {total} are placeholders filled in by the interface. Keep them unchanged.
+#: app/I18n/JsStringCatalog.php:441
+msgid "Picked up {item} at position {position} of {total}. Arrow keys move it, Space or Enter drops it, Escape cancels."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:442
+msgid "Place and publish it"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:443
+msgid "Placeholder"
+msgstr ""
+
+#. translators: %d: number of presets.
+#: app/I18n/JsStringCatalog.php:444
+#: app/Platforms/WooCommerce/Health.php:81
+#: app/Platforms/WooCommerce/Health.php:82
+msgid "Placement"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:445
+msgid "Placement test"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:446
+msgid "Plugin"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:447
+msgid "Preset colours"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:448
+msgid "Preset copied"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:449
+msgid "Preset deleted"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:450
+msgid "Preset editor steps"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:451
+msgid "Preset name"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:452
+msgid "Preset name saved"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:453
+msgid "Preset turned off"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:454
+msgid "Preset turned on"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:455
+msgid "Presets"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:456
+msgid "Presets could not load"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:457
+msgid "Preview"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:458
+msgid "Preview on your shop"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:459
+msgid "Previous"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:460
+msgid "Previous month"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:461
+msgid "Previous slide"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:462
+msgid "Previous year"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:463
+msgid "Previous years"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:465
+msgid "Price range"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:466
+msgid "Priority"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:467
+msgid "Privacy"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:468
+msgid "Product categories"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:469
+msgid "Product categories, tags and brands, by slug, comma-separated"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:470
+#: app/Providers/AdminServiceProvider.php:100
+#: app/Providers/AdminServiceProvider.php:101
+msgid "Product Filters"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:471
+msgid "Product name"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:472
+msgid "Product results found"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:473
+msgid "Product results not found: the page may not use WooCommerce’s product list, or the Product Collection does not use the page’s products."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:474
+msgid "Product search results"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:475
+msgid "Product tags"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:476
+msgid "Products"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:477
+msgid "Publish"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:478
+msgid "Publish and turn on"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:479
+msgid "Publish changes"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:480
+msgid "Published"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:481
+msgid "Publishing…"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:482
+msgid "Quote"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:483
+msgid "Radio buttons (one choice)"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:484
+msgid "Rating"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:485
+msgid "Rating cleared"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:486
+msgid "Red"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:487
+msgid "Redo"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:488
+msgid "Reload"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:489
+msgid "Reload the page and sign in again to keep working."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:490
+msgid "Reload to see their changes. Your unsaved changes will be lost."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:491
+msgid "Remove"
+msgstr ""
+
+#. translators: {label} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:493
+msgid "Remove {label}"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:495
+#, php-format
+msgid "Remove %s"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:496
+msgid "Remove all data when the plugin is deleted"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:497
+msgid "Remove link"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:498
+msgid "Removes presets, settings and swatches. Products and WooCommerce settings are never touched."
+msgstr ""
+
+#. translators: {column} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:500
+msgid "Resize {column}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:501
+msgid "Restore"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:502
+msgid "Retry"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:503
+msgid "Rows per page"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:504
+msgid "Run the test"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:505
+msgid "Sample"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:506
+msgid "Saturation"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:507
+msgid "Save"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:508
+msgid "Save settings"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:509
+msgid "Save swatches"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:510
+msgid "Save the draft and get preview links"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:511
+msgid "Saving…"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:512
+msgid "Screen colour picking is unavailable in this browser"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:513
+msgid "Scroll tabs backward"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:514
+msgid "Scroll tabs forward"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:515
+msgid "Scroll to top"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:517
+msgid "Search box"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:518
+msgid "Search engines and data"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:519
+msgid "Search for a command to run..."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:520
+msgid "Search pages"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:521
+msgid "Search pages and presets…"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:522
+msgid "Search presets"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:523
+msgid "Search presets…"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:524
+msgid "Search results"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:525
+msgid "Search words (name, description, SKU, barcode)"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:526
+msgid "Search…"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:527
+msgid "Searching…"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:528
+msgid "Second"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:529
+msgid "Second colour"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:531
+#, php-format
+msgid "Second colour code for %s"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:532
+msgid "See the draft on real pages before publishing. Only you see it, for five minutes; shoppers keep seeing the published filters."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:533
+msgid "Select all"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:534
+msgid "Select all rows on this page"
+msgstr ""
+
+#. translators: {name} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:536
+msgid "Select row {name}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:537
+msgid "Send message"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:538
+msgid "Sending"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:539
+msgid "Sent"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:540
+msgid "Set colour swatches (optional)"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:541
+msgid "Set up"
+msgstr ""
+
+#. translators: 1: number of products, 2: the limit.
+#: app/I18n/JsStringCatalog.php:542
+#: app/Platforms/WooCommerce/Health.php:86
+#: app/Platforms/WooCommerce/Health.php:87
+msgid "Settings"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:543
+msgid "Settings could not load"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:544
+msgid "Settings in WooCommerce and your theme that change how filters work, and what to do about them."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:545
+msgid "Settings in WooCommerce and your theme that change how filters work."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:546
+msgid "Settings saved"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:549
+msgid "Shop page"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:550
+msgid "Shoppers see these filters now on the pages it is placed on."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:551
+msgid "Shoppers still see the published filters until you publish. Placement changes apply now."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:552
+msgid "Short description"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:553
+msgid "Short label"
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:555
+#, php-format
+msgid "Short label for %s"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:556
+msgid "Shortcode for the page’s preset"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:557
+msgid "Shortcode for this preset only"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:558
+msgid "Shortcode:"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:559
+msgid "Show active filters as removable chips"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:560
+msgid "Show automatically"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:561
+msgid "Show how many products match"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:562
+msgid "Show options"
+msgstr ""
+
+#. translators: {title} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:564
+msgid "Show or hide {title}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:565
+msgid "Show password"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:566
+msgid "Show them"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:567
+msgid "Show them greyed out"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:568
+msgid "Shown as"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:569
+msgid "Shows on"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:570
+msgid "Sidebar"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:571
+msgid "Skip tour"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:572
+msgid "SKU, including each variation’s SKU"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:573
+msgid "slide"
+msgstr ""
+
+#. translators: {index}, {count} are placeholders filled in by the interface. Keep them unchanged.
+#: app/I18n/JsStringCatalog.php:575
+msgid "Slide {index} of {count}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:576
+msgid "Slider step"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:577
+msgid "Slider with two boxes"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:578
+msgid "Some settings need attention"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:579
+msgid "Someone else saved this preset"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:580
+msgid "Something is missing."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:581
+msgid "Something went wrong"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:582
+msgid "Something went wrong. Try again."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:583
+msgid "Sort by"
+msgstr ""
+
+#. translators: {column}, {direction} are placeholders filled in by the interface. Keep them unchanged.
+#: app/I18n/JsStringCatalog.php:585
+msgid "Sorted by {column}, {direction}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:586
+msgid "Source"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:587
+msgid "Star ratings, such as 4,5"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:588
+msgid "Stars"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:589
+msgid "Start closed (shoppers open it)"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:590
+msgid "Status"
+msgstr ""
+
+#. translators: {current}, {total} are placeholders filled in by the interface. Keep them unchanged.
+#: app/I18n/JsStringCatalog.php:592
+msgid "Step {current} of {total}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:593
+msgid "Strikethrough"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:594
+msgid "Strong"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:595
+msgid "Suggest a preset"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:596
+msgid "Suggestions"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:597
+msgid "Swatches"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:598
+msgid "Swatches could not load"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:599
+msgid "Swatches saved"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:600
+msgid "Switch"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:601
+msgid "Switch to dark theme"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:602
+msgid "Switch to light theme"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:603
+msgid "Tags"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:604
+msgid "Target"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:605
+msgid "Taxonomies"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:606
+msgid "Taxonomy"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:607
+msgid "Testing…"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:608
+msgid "Text style"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:609
+msgid "That did not work"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:610
+msgid "The change could not be saved."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:611
+msgid "The colour could not be picked"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:612
+msgid "The filters go back to the published version. Placement is kept."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:613
+msgid "The number beside each value, such as “Red (12)”. Counts are always exact; on very large shops they can slow pages, so Automatic turns them off above a size."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:614
+msgid "The overview could not load"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:615
+msgid "The page did not load for a visitor."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:616
+msgid "The plugin stores nothing about shoppers and makes no calls to other services. Filters and search words are part of the page address."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:617
+msgid "the plugin was updated"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:618
+msgid "The preset and its settings are removed."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:619
+msgid "The preset and its settings are removed. Shop pages that used it show no filters until another preset matches."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:620
+msgid "The preset shows on any page that matches one of these. Leave the terms empty to match all of them."
+msgstr ""
+
+#. translators: %s, %d and numbered forms such as %1$s are values the interface fills in. Keep them, and move them if the word order needs it.
+#: app/I18n/JsStringCatalog.php:622
+#, php-format
+msgid "The request failed (%d)."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:623
+msgid "The search box in a preset uses WooCommerce’s product search, which also matches SKUs and barcodes."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:624
+msgid "The shop’s product search is back to WordPress’s own"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:625
+msgid "The shop’s product search now finds SKUs too"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:626
+msgid "The site could not be reached. Check your connection and try again."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:627
+#: app/Platforms/WooCommerce/Health.php:74
+msgid "Theme"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:628
+msgid "This attribute has no values yet."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:629
+msgid "This has no values yet, so it will not show. "
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:630
+msgid "This month"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:631
+msgid "This page is not available."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:632
+msgid "This page was updated while the window was open. Reload to get it."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:633
+msgid "This page was updated while the window was open. Reload to get the new version."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:634
+msgid "This preset could not load"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:635
+msgid "Today"
+msgstr ""
+
+#. translators: {date} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:637
+msgid "Today, {date}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:638
+msgid "Toggle Sidebar"
+msgstr ""
+
+#. translators: {count} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:640
+msgid "Too many files: you can add {count} at most"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:641
+msgid "Too weak"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:642
+msgid "Try again"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:643
+msgid "Try another search or status."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:644
+msgid "Turn counts off above (products)"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:645
+msgid "Turn off"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:646
+msgid "Turn on"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:647
+msgid "Turned off"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:648
+msgid "Underline"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:649
+msgid "Undo"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:650
+msgid "Unpublished changes"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:651
+msgid "Unsaved changes"
+msgstr ""
+
+#. translators: {value} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:653
+msgid "Up {value}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:654
+msgid "Update results at each change"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:655
+msgid "Update with an Apply button"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:656
+msgid "Upload"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:657
+msgid "Upload complete"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:658
+msgid "Upload failed"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:659
+msgid "Use for product search"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:660
+msgid "Value"
+msgstr ""
+
+#. translators: {index}, {count} are placeholders filled in by the interface. Keep them unchanged.
+#: app/I18n/JsStringCatalog.php:662
+msgid "Value {index} of {count}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:663
+msgid "Values with no products"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:664
+msgid "Versions"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:665
+msgid "Vertical, for a sidebar"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:666
+msgid "Very strong"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:667
+msgid "Weak"
+msgstr ""
+
+#. translators: {week} is a placeholder filled in by the interface. Keep it unchanged.
+#: app/I18n/JsStringCatalog.php:669
+msgid "Week {week}"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:670
+msgid "Week number"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:671
+msgid "What it searches"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:672
+msgid "When more than 1,000 products match, the first 1,000 in the shop’s order are used and shoppers are asked to add a word or a filter."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:673
+msgid "When several presets match a page, the lowest number wins."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:674
+msgid "When shoppers pick several"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:675
+msgid "Where filters show"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:676
+msgid "Where it shows"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:677
+msgid "Wrap lines"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:678
+msgid "Year"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:679
+msgid "Yes, above the products"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:680
+msgid "Yesterday"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:681
+msgid "Your changes to this preset will be lost."
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:682
+msgid "Your session has expired"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:683
+msgid "Your shop"
+msgstr ""
+
+#: app/I18n/JsStringCatalog.php:684
+msgid "Your theme’s product search"
+msgstr ""
+
+#. translators: %s: a version number.
+#: app/Platforms/WooCommerce/Health.php:63
+#: app/Platforms/WooCommerce/Health.php:64
+msgid "WooCommerce version"
+msgstr ""
+
+#. translators: %s: a version number.
+#: app/Platforms/WooCommerce/Health.php:63
+#, php-format
+msgid "WooCommerce %s runs the filters on its own product query."
+msgstr ""
+
+#. translators: 1: installed version, 2: required version.
+#: app/Platforms/WooCommerce/Health.php:64
+#, php-format
+msgid "WooCommerce %1$s is older than %2$s. Some filters may not narrow the results until WooCommerce is updated."
+msgstr ""
+
+#. translators: 1: installed version, 2: required version.
+#: app/Platforms/WooCommerce/Health.php:64
+msgid "Update plugins"
+msgstr ""
+
+#: app/Platforms/WooCommerce/Health.php:67
+#: app/Platforms/WooCommerce/Health.php:68
+msgid "Attribute filtering"
+msgstr ""
+
+#: app/Platforms/WooCommerce/Health.php:67
+msgid "WooCommerce uses its attributes lookup table, so filtering by size or colour respects each variation’s stock."
+msgstr ""
+
+#: app/Platforms/WooCommerce/Health.php:68
+msgid "Sold-out sizes and colours can still match. Turn on “Use the product attributes lookup table for catalog filtering” in WooCommerce › Settings › Products › Advanced."
+msgstr ""
+
+#: app/Platforms/WooCommerce/Health.php:68
+msgid "Open the setting"
+msgstr ""
+
+#: app/Platforms/WooCommerce/Health.php:70
+msgid "Out-of-stock products"
+msgstr ""
+
+#: app/Platforms/WooCommerce/Health.php:71
+msgid "The shop hides out-of-stock products, so the Availability filter does not offer “Out of stock”."
+msgstr ""
+
+#: app/Platforms/WooCommerce/Health.php:72
+msgid "The shop shows out-of-stock products, so the Availability filter can offer “Out of stock”."
+msgstr ""
+
+#: app/Platforms/WooCommerce/Health.php:72
+msgid "Inventory settings"
+msgstr ""
+
+#: app/Platforms/WooCommerce/Health.php:75
+msgid "A block theme: filters work with the Product Collection block when it uses the page’s own products (“Sync with current query”)."
+msgstr ""
+
+#: app/Platforms/WooCommerce/Health.php:76
+msgid "A classic theme: filters work on WooCommerce’s shop and archive templates."
+msgstr ""
+
+#. translators: %d: number of presets.
+#: app/Platforms/WooCommerce/Health.php:81
+#, php-format
+msgid "%d preset is on and placed."
+msgid_plural "%d presets are on and placed."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of presets.
+#: app/Platforms/WooCommerce/Health.php:82
+msgid "No preset is on and placed yet, so shoppers do not see filters. Open a preset, choose where it shows, and publish it."
+msgstr ""
+
+#. translators: 1: number of products, 2: the limit.
+#: app/Platforms/WooCommerce/Health.php:86
+#, php-format
+msgid "Counts are off because the shop has %1$s products, more than %2$s. Filters still work. Change this in Settings."
+msgstr ""
+
+#. translators: 1: number of products, 2: the limit.
+#: app/Platforms/WooCommerce/Health.php:87
+msgid "Counts are turned off in Settings."
+msgstr ""
+
+#: app/Platforms/WooCommerce/Health.php:88
+msgid "WooCommerce’s Store API is not available, so counts cannot be shown. Filters still work."
+msgstr ""
+
+#: app/Platforms/WooCommerce/Health.php:89
+msgid "Each choice shows how many products it gives."
+msgstr ""
+
+#: app/Platforms/WooCommerce/Health.php:93
+msgid "WooCommerce’s own filters"
+msgstr ""
+
+#: app/Platforms/WooCommerce/Health.php:93
+msgid "A template also uses WooCommerce’s Product Filters block. Both read the same address, so they agree; you may want only one on a page."
+msgstr ""
+
+#: app/Platforms/WooCommerce/Health.php:93
+msgid "Edit templates"
+msgstr ""
+
+#: app/Platforms/WooCommerce/Privacy.php:26
+msgid "Product filters and search on this shop do not store anything about shoppers. The filters and search words a shopper chooses are part of the page address (URL), so like any page address they may appear in the web server’s access logs and in the browser history."
+msgstr ""
+
+#: app/Platforms/WooCommerce/Privacy.php:27
+msgid "Maze Product Filters"
+msgstr ""
+
+#: app/Platforms/WooCommerce/ProductAdmin/SwatchColumn.php:46
+msgid "Swatch"
+msgstr ""
+
+#: app/Platforms/WooCommerce/ProductAdmin/SwatchColumn.php:61
+msgid "Set"
+msgstr ""
+
+#: app/Platforms/WooCommerce/ProductAdmin/SwatchColumn.php:65
+msgid "Edit swatch"
+msgstr ""
+
+#: app/Platforms/WooCommerce/Storefront/Panel.php:64
+msgid "Product filters show on the shop, product category, tag, brand and attribute pages, and on product search results."
+msgstr ""
+
+#: app/Platforms/WooCommerce/Storefront/Panel.php:68
+msgid "No filter preset is placed on this page. Choose where a preset shows in Product Filters › Presets › Placement."
+msgstr ""
+
+#: app/Platforms/WooCommerce/Storefront/Panel.php:75
+msgid "The filters could not be shown on this page."
+msgstr ""
+
+#: app/Platforms/WooCommerce/Storefront/Panel.php:120
+msgid "(Only people who can edit the site see this.)"
+msgstr ""
+
+#. translators: %s: the words the shopper searched for.
+#: app/Platforms/WooCommerce/Storefront/PanelBuilder.php:292
+#, php-format
+msgid "Search: “%s”"
+msgstr ""
+
+#: app/Platforms/WooCommerce/Storefront/PanelBuilder.php:407
+msgid "Out of stock"
+msgstr ""
+
+#. translators: %d: a number of stars, 1 to 5.
+#: app/Platforms/WooCommerce/Storefront/PanelBuilder.php:423
+#, php-format
+msgid "%d star"
+msgid_plural "%d stars"
+msgstr[0] ""
+msgstr[1] ""
+
+#: app/Providers/AdminServiceProvider.php:87
+msgid "Open"
+msgstr ""
+
+#: app/Providers/WooCommerceServiceProvider.php:64
+msgid "Maze Product Filters needs WooCommerce to be active. Your filter presets are kept."
+msgstr ""
+
+#: maze-product-filters.php:45
+msgid "Maze Product Filters could not load its framework: upload a complete plugin package including lib/Illuminate/MazeWP/."
+msgstr ""
+
+#: templates/maze-product-filters/chips.php:16
+msgid "Active filters"
+msgstr ""
+
+#: templates/maze-product-filters/chips.php:20
+msgid "Remove filter:"
+msgstr ""
+
+#: templates/maze-product-filters/chips.php:26
+#: templates/maze-product-filters/panel.php:61
+msgid "Clear all"
+msgstr ""
+
+#. translators: %s: number of further choices.
+#: templates/maze-product-filters/facet-checkbox.php:59
+#, php-format
+msgid "Show %s more"
+msgstr ""
+
+#: templates/maze-product-filters/facet-dropdown.php:25
+#: templates/maze-product-filters/facet-radio.php:30
+msgid "Any"
+msgstr ""
+
+#: templates/maze-product-filters/facet-price.php:24
+msgid "Lowest price"
+msgstr ""
+
+#: templates/maze-product-filters/facet-price.php:25
+msgid "Highest price"
+msgstr ""
+
+#: templates/maze-product-filters/facet-price.php:28
+msgid "Min"
+msgstr ""
+
+#: templates/maze-product-filters/facet-price.php:31
+msgid "Max"
+msgstr ""
+
+#: templates/maze-product-filters/panel.php:21
+msgid "Close filters"
+msgstr ""
+
+#: templates/maze-product-filters/panel.php:23
+msgid "Previewing a draft. Only you can see this."
+msgstr ""
+
+#: templates/maze-product-filters/panel.php:32
+msgid "Product filters"
+msgstr ""
+
+#. translators: %s: number of products.
+#: templates/maze-product-filters/panel.php:41
+#, php-format
+msgid "%s product"
+msgid_plural "%s products"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/maze-product-filters/panel.php:49
+msgid "Many products match. Add a word or a filter."
+msgstr ""
+
+#: templates/maze-product-filters/panel.php:59
+msgid "Apply filters"
+msgstr ""
+
+#: templates/maze-product-filters/recovery.php:17
+msgid "No products match these filters."
+msgstr ""
+
+#: templates/maze-product-filters/recovery.php:20
+msgid "Remove the last filter"
+msgstr ""
+
+#. translators: %s: the words the shopper searched for.
+#: templates/maze-product-filters/recovery.php:26
+#, php-format
+msgid "Search “%s” without filters"
+msgstr ""
+
+#: templates/maze-product-filters/recovery.php:30
+msgid "Clear all filters"
+msgstr ""
+
+#: blocks/filters/editor.js:28
+msgid "Preset"
+msgstr ""
+
+#: blocks/filters/editor.js:30
+msgid "Preset (optional)"
+msgstr ""
+
+#: blocks/filters/editor.js:31
+msgid "Leave empty to show the preset placed on each page. Or enter a preset’s slug from Product Filters › Presets."
+msgstr ""
+
+#: blocks/filters/editor.js:42
+msgid "Product filters show on shop, category, tag, brand and attribute pages and on product search results. The preview below is how the block looks outside those pages."
+msgstr ""
+
+#: blocks/filters/block.json
+msgctxt "block title"
+msgid "Product Filters (Maze)"
+msgstr ""
+
+#: blocks/filters/block.json
+msgctxt "block description"
+msgid "Filters and search for the products on this shop, category or search page. Shows the preset placed here, or the one you choose."
+msgstr ""
+
+#: blocks/filters/block.json
+msgctxt "block keyword"
+msgid "filter"
+msgstr ""
+
+#: blocks/filters/block.json
+msgctxt "block keyword"
+msgid "facet"
+msgstr ""
+
+#: blocks/filters/block.json
+msgctxt "block keyword"
+msgid "search"
+msgstr ""
+
+#: blocks/filters/block.json
+msgctxt "block keyword"
+msgid "woocommerce"
+msgstr ""
